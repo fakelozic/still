@@ -1,5 +1,9 @@
 # still
 
+> **still has moved** to [zroid-tools](https://github.com/fakelozic/zroid-tools/tree/main/apps/still),
+> with its history, where it is built with the other Zig Android apps and draws its text with
+> [zui](https://github.com/fakelozic/zui). This repo is kept as it was and is no longer updated.
+
 A fast photo camera for Android that keeps pictures the way the sensor saw them: no noise
 smoothing, no sharpening, no multi-frame tricks. Written in Zig as a `NativeActivity`: no Java
 or Kotlin of its own, and no Gradle.
